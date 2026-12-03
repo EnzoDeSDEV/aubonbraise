@@ -6,6 +6,13 @@ First, run the development server:
 
 ```bash
 npm run dev
+
+# and 
+
+ngrok http 3000
+
+# to send the upgrade of the project to look client 
+
 # or
 yarn dev
 # or

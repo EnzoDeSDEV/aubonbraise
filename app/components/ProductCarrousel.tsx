@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { product } from "../data/product";
 import ProductCard from "./ProductCard";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 export default function ProductCarrousel() {
   const [index, setIndex] = useState(product.length);
@@ -38,7 +39,7 @@ export default function ProductCarrousel() {
 
   return (
     <div className="flex items-center gap-4">
-      <button onClick={BeforePreviousProduct}>←</button>
+      <button onClick={BeforePreviousProduct}><ChevronLeft size={50}/></button>
 
       <div className="w-full min-w-0 overflow-hidden">
         <div
@@ -59,7 +60,7 @@ export default function ProductCarrousel() {
         </div>
       </div>
 
-      <button onClick={NextPreviousProduct}>→</button>
+      <button onClick={NextPreviousProduct}><ChevronRight  size={50}/></button>
     </div>
   );
 }
